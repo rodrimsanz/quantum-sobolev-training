@@ -1,0 +1,6 @@
+numpy>=2.0
+matplotlib>=3.8
+pennylane==0.45.*
+jax==0.7.1
+optax>=0.2.4
+jupyter
